@@ -1,0 +1,1 @@
+Integrációs tesztek és mockolás témaköre.

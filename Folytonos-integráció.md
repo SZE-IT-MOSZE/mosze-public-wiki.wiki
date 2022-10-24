@@ -1,0 +1,1 @@
+Folytonos integrációhoz (CI/CD) köthető segédanyagok (Jira, Jenkins, Github actions).

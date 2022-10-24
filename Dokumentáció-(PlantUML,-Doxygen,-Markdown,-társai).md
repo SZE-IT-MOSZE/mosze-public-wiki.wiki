@@ -1,0 +1,1 @@
+Dokumentáláshoz köthető segédanyagok, mint PlantUML, Doxygen, Markdown.

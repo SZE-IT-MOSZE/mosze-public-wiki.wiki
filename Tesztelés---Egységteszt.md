@@ -1,0 +1,1 @@
+Egységteszthez köthető segédanyagok.

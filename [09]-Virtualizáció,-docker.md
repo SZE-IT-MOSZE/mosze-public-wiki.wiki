@@ -1,0 +1,1 @@
+Virtualizáció és Docker témaköréhez köthető segédanyagok.

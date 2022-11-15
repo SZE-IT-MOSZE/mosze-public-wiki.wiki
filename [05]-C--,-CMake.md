@@ -9,3 +9,14 @@
 * CMake projekt importálása Visual Studio-ba: https://learn.microsoft.com/en-us/cpp/build/cmake-projects-in-visual-studio?view=msvc-170
 * Visual Studio Solution (*.sln) és projekt (*.vcxproj) generálása: https://discourse.cmake.org/t/how-to-use-cmake-to-generate-visual-studio-sln-and-vcxproj/5878
 * Windows alatt futtatás és generálás GUI segítségével: https://cmake.org/runningcmake/
+
+#### CMake segítségével Visual Studio Solution generálása
+
+Hozzunk létre egy mappát (pl. build, vagy sln), ahova szeretnénk a kimenetet elkészíteni.
+
+A CMake-nek a következő parancsot szükséges kiadni (A 17 tetszőleges VIsual Studio Verzióval helyettesíthető):
+```
+cmake .. -G "Visual Studio 17 2022"
+```
+
+Parancssor helyett használható a CMake GUI is, amiből a CMake összes funkcionalitása elérhető.

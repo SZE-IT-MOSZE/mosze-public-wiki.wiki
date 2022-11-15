@@ -1,5 +1,12 @@
 # C++ segédanyagok
 
+## Fejlesztés Windows alatt - Visual Studio toolchain
+Windows alatt egyre hasonlóbb a programok fejlesztése, mint POSIX/Linux rendszerek alatt. A Visual Studio kiegészítő fejlesztőeszközei elérhetőek a következő programok segítségével (a példában :
+- Command Prompt: "Developer Command Prompt for VS 2022"
+- Powershell: "Developer Powershell for VS 2022"
+
+A szintaxis innentől kezdve nagyon hasonló a POSIX és Linux kompatibilis szoftverekkel.
+
 ## CMake segédanyagok
 
 ### Visual Studio - CMake

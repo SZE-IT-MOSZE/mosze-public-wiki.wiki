@@ -14,7 +14,7 @@
 
 Hozzunk létre egy mappát (pl. build, vagy sln), ahova szeretnénk a kimenetet elkészíteni.
 
-A CMake-nek a következő parancsot szükséges kiadni (A 17 tetszőleges VIsual Studio Verzióval helyettesíthető):
+A CMake-nek a következő parancsot szükséges kiadni (A 17 tetszőleges Visual Studio Verzióval helyettesíthető):
 ```
 cmake .. -G "Visual Studio 17 2022"
 ```

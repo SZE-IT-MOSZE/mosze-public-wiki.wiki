@@ -10,6 +10,7 @@ add_executable(game main.cpp)
 set(StoryFiles "story.txt;aux.txt;pl.txt")
 # A sztori fájlokon végigiterálás és másolás
 foreach(storyfile ${StoryFiles})
+    # Iterált fájl másolása
     add_custom_command(TARGET game POST_BUILD
         COMMAND ${CMAKE_COMMAND} -E
         copy ${CMAKE_SOURCE_DIR}/${storyfile} ${CMAKE_CURRENT_BINARY_DIR}
